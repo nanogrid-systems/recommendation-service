@@ -1,0 +1,3 @@
+service: recommendation-service
+dependencies:
+  - geo-service
